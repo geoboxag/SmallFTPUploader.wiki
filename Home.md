@@ -1,1 +1,3 @@
 Welcome to the SmallFTPUploader wiki!
+
+Bedienung mit Drag'n'Drop beschreiben. Inkl. kleinem Bild...
